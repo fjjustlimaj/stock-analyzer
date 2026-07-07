@@ -1,0 +1,12 @@
+/* styles/responsive.css
+   Regras responsivas
+*/
+@media (max-width: 900px){
+  .app-grid{grid-template-columns: 1fr}
+  .sidebar{display:none}
+  body{font-size:15px}
+}
+
+@media (max-width: 480px){
+  .container{padding:12px}
+}

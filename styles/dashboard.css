@@ -1,0 +1,15 @@
+/* styles/dashboard.css
+   Regras de layout para dashboard e componentes de grade
+*/
+.app-grid{
+  display:grid;
+  grid-template-columns: 260px 1fr;
+  gap:var(--gap);
+  min-height:100vh;
+}
+
+.main-area{padding:24px}
+
+.card{background:var(--card);border-radius:var(--border-radius);box-shadow:var(--shadow);padding:16px;margin-bottom:16px;border:1px solid rgba(15,23,42,0.04)}
+.card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}

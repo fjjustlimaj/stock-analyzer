@@ -1,0 +1,40 @@
+/* styles/style.css
+   Projeto: Stock Analyzer — estilo base
+   Observações:
+   - Arquivo de base com variáveis de tema, tipografia e utilitários
+   - Tema claro/escuro controlado pela classe no <body>
+   - Não contém layout específico de páginas (styles/dashboard.css)
+*/
+:root{
+  --bg: #ffffff;
+  --text: #0b1220;
+  --muted: #6b7280;
+  --primary: #0b5ed7;
+  --surface: #f7fafc;
+  --card: #ffffff;
+  --shadow: 0 1px 3px rgba(2,6,23,0.06);
+  --border-radius: 8px;
+  --max-width: 1200px;
+  --gap: 16px;
+}
+
+body.theme-dark{
+  --bg: #071028;
+  --text: #e6eef8;
+  --muted: #9aa6b2;
+  --primary: #2b9cff;
+  --surface: #071028;
+  --card: #071028;
+  --shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+body{background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;}
+a{color:var(--primary);text-decoration:none}
+.container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+/* pequenas utilidades */
+.hidden{display:none}
+.flex{display:flex}
+.center{display:flex;align-items:center;justify-content:center}
